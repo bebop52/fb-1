@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара - SASS</title>
+    <!-- Подключаем СКОМПИЛИРОВАННЫЙ CSS файл -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Контейнер для центрирования карточки на странице (необязательно для задания) -->
+    <div class="container">
+        <!-- КАРТОЧКА ТОВАРА - основной элемент -->
+        <div class="card card--sale">  <!-- Добавим модификатор "распродажа" для примера -->
+            <!-- Фотография товара -->
+            <img src="images/product.jpg" alt="Фото товара" class="card__image">
+            
+            <!-- Контентная часть карточки -->
+            <div class="card__content">
+                <!-- Название товара -->
+                <h2 class="card__title">Смартфон POCO X7 Pro</h2>
+                
+                <!-- Описание товара -->
+                <p class="card__description">
+                    Мощный смартфон с 6.7-дюймовым дисплеем, тройной камерой 108 МП и ёмким аккумулятором.
+                </p>
+                
+                <!-- Цена товара -->
+                <div class="card__price">49 990 ₽</div>
+                
+                <!-- Кнопка для покупки (используем миксин) -->
+                <button class="button">В корзину</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
